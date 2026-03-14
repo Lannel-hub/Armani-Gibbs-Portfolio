@@ -228,7 +228,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
     <p class="hero-bio">Bridging the precision of physics with the frontier of artificial intelligence. I train large language models, engineer adversarial prompts, and conduct rigorous scientific research — applying academic discipline to every complex system I encounter.</p>
     <div class="cta-row">
       <a href="#experience" class="btn btn-gold">View My Work</a>
-      <a href="/cdn-cgi/l/email-protection#3a5b4e495d0d02037a52554e575b535614595557" class="btn btn-outline">Get in Touch</a>
+      <a href="mailto:atsg789@hotmail.com" class="btn btn-outline">Get in Touch</a>
     </div>
     <div class="stats">
       <div class="stat"><div class="stat-n">4+</div><div class="stat-l">Years AI Training</div></div>
@@ -264,7 +264,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
       <div class="ic"><div class="ic-lbl">Current Role</div><div class="ic-val">AI Trainer — Scale AI (Remote)</div></div>
       <div class="ic"><div class="ic-lbl">Research Base</div><div class="ic-val">Morehead State University, KY</div></div>
       <div class="ic"><div class="ic-lbl">Specialisation</div><div class="ic-val">Prompt Engineering &amp; LLM Evaluation</div></div>
-      <div class="ic"><div class="ic-lbl">Email</div><div class="ic-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="016075726636393841696e756c60686d2f626e6c">[email&#160;protected]</a></div></div>
+      <div class="ic"><div class="ic-lbl">Email</div><div class="ic-val">atsg789@hotmail.com</div></div>
       <div class="ic"><div class="ic-lbl">Status</div><div class="ic-val" style="color:var(--green)">● Open to Opportunities</div></div>
     </div>
   </div>
@@ -418,10 +418,10 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
     <div class="s-rule center"></div>
     <p class="contact-desc">Open to new opportunities in AI research, model training, academic collaboration, and scientific consulting. Whether you have a project in mind or simply want to connect — I'd love to hear from you.</p>
     <div class="contact-grid">
-      <a href="/cdn-cgi/l/email-protection#3a5b4e495d0d02037a52554e575b535614595557" class="contact-card">
+      <a href="mailto:atsg789@hotmail.com" class="contact-card">
         <div class="cc-icon">✉️</div>
         <div class="cc-lbl">Email</div>
-        <div class="cc-val"><span class="__cf_email__" data-cfemail="dfbeabacb8e8e7e69fb7b0abb2beb6b3f1bcb0b2">[email&#160;protected]</span></div>
+        <div class="cc-val">atsg789@hotmail.com</div>
       </a>
       <div class="contact-card">
         <div class="cc-icon">📍</div>
@@ -433,13 +433,8 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
         <div class="cc-lbl">Status</div>
         <div class="cc-val" style="color:var(--green)">Available for Work</div>
       </div>
-      <a href="https://www.linkedin.com/in/armani-smith-gibbs-4645a53b7" target="_blank" rel="noopener noreferrer" class="contact-card">
-        <div class="cc-icon">🔗</div>
-        <div class="cc-lbl">LinkedIn</div>
-        <div class="cc-val">armani-smith-gibbs</div>
-      </a>
     </div>
-    <a href="/cdn-cgi/l/email-protection#7312070014444b4a331b1c071e121a1f5d101c1e" class="btn btn-gold">Send a Message</a>
+    <a href="mailto:atsg789@hotmail.com" class="btn btn-gold">Send a Message</a>
   </div>
 </section>
 
@@ -451,7 +446,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
 
 <div id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</div>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 /* CURSOR */
 const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
 document.addEventListener('mousemove',e=>{
@@ -482,4 +477,14 @@ window.addEventListener('scroll',()=>{
   navbar.classList.toggle('scrolled',window.scrollY>40);
   document.getElementById('btt').classList.toggle('show',window.scrollY>400);
   let cur2='';
-  secs.forEach(s=
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-220)cur2=s.id;});
+  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur2));
+});
+
+/* HAMBURGER */
+const ham=document.getElementById('hamburger'),mob=document.getElementById('mobileMenu');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open');});
+function closeMenu(){ham.classList.remove('open');mob.classList.remove('open');}
+</script>
+</body>
+</html>
