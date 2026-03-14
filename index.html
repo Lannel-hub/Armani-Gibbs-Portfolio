@@ -79,6 +79,13 @@ nav.scrolled{padding:1rem 5rem;}
 .photo-border{position:absolute;top:-12px;left:-12px;right:12px;bottom:12px;border:1px solid rgba(212,168,75,.35);pointer-events:none;z-index:2;}
 .avail-badge{position:absolute;bottom:-16px;left:16px;z-index:3;background:var(--gold);color:var(--bg);font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.16em;padding:.45rem 1rem;}
 
+/* MOBILE PHOTO */
+.mobile-photo-wrap{display:none;width:200px;margin:0 auto 3rem;position:relative;}
+.mobile-photo-wrap .photo-wrap{padding-bottom:100%;border-radius:0;}
+.mobile-photo-wrap .photo-initials{font-size:4rem;}
+.mobile-photo-wrap .photo-border{top:-8px;left:-8px;right:8px;bottom:8px;}
+.mobile-photo-wrap .avail-badge{font-size:.55rem;bottom:-14px;left:10px;}
+
 /* SECTIONS */
 .section{padding:7rem 5rem;position:relative;z-index:1;}
 .section-alt{background:var(--surface);}
@@ -176,8 +183,13 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   nav.scrolled{padding:.9rem 2rem;}
   .nav-links{display:none;}
   .hamburger{display:flex;}
-  .hero{grid-template-columns:1fr;padding:8rem 2rem 5rem;}
+  .hero{grid-template-columns:1fr;padding:8rem 2rem 5rem;text-align:center;}
   .hero-photo{display:none;}
+  .mobile-photo-wrap{display:block;}
+  .chip{margin-left:auto;margin-right:auto;}
+  .hero-bio{margin-left:auto;margin-right:auto;}
+  .cta-row{justify-content:center;}
+  .stats{justify-content:center;}
   .section{padding:5rem 2rem;}
   .about-grid{grid-template-columns:1fr;gap:3rem;}
   .exp-item{grid-template-columns:1fr;gap:.3rem;}
@@ -195,7 +207,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
 <div id="cur-ring"></div>
 <canvas id="stars"></canvas>
 
-<!-- Mobile Menu -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" onclick="closeMenu()">About</a>
   <a href="#experience" onclick="closeMenu()">Experience</a>
@@ -204,7 +215,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   <a href="#contact" onclick="closeMenu()">Contact</a>
 </div>
 
-<!-- NAV -->
 <nav id="navbar">
   <a href="#" class="nav-logo">A · S · G</a>
   <ul class="nav-links" id="navLinks">
@@ -219,8 +229,15 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   </button>
 </nav>
 
-<!-- HERO -->
 <section class="hero" id="home">
+  <div class="mobile-photo-wrap">
+    <div class="photo-border"></div>
+    <div class="photo-wrap">
+      <img src="photo.jpg" alt="Armani Smith-Gibbs" onerror="this.style.display='none'"/>
+      <div class="photo-initials">ASG</div>
+    </div>
+    <div class="avail-badge">Available for Work</div>
+  </div>
   <div>
     <div class="chip"><span class="chip-dot"></span>Available for Opportunities</div>
     <h1 class="hero-name">Armani<br/><em>Smith-Gibbs</em></h1>
@@ -236,11 +253,9 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
       <div class="stat"><div class="stat-n">100+</div><div class="stat-l">Students Mentored</div></div>
     </div>
   </div>
-
   <div class="hero-photo">
     <div class="photo-border"></div>
     <div class="photo-wrap">
-      <!-- To add your photo: rename your image file to "photo.jpg" and place it in the same folder as this HTML file -->
       <img src="photo.jpg" alt="Armani Smith-Gibbs" onerror="this.style.display='none'"/>
       <div class="photo-initials">ASG</div>
     </div>
@@ -248,7 +263,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   </div>
 </section>
 
-<!-- ABOUT -->
 <section class="section section-alt" id="about">
   <div class="about-grid">
     <div class="about-text reveal">
@@ -270,7 +284,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section class="section" id="experience">
   <div class="exp-wrap">
     <div class="reveal">
@@ -278,7 +291,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
       <h2 class="s-title">Professional <em>Experience</em></h2>
       <div class="s-rule"></div>
     </div>
-
     <div class="exp-item reveal">
       <div class="exp-line"></div><div class="exp-dot"></div>
       <div class="exp-meta">
@@ -299,7 +311,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
         <div class="tags"><span class="tag">LLM Training</span><span class="tag">Prompt Engineering</span><span class="tag">Model Evaluation</span><span class="tag">Multimodal Annotation</span><span class="tag">Reasoning Assessment</span></div>
       </div>
     </div>
-
     <div class="exp-item reveal">
       <div class="exp-meta">
         <div class="exp-date">Nov 2022 — Present</div>
@@ -317,7 +328,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
         <div class="tags"><span class="tag">Physics Research</span><span class="tag">Data Analysis</span><span class="tag">Theoretical Modelling</span><span class="tag">Scientific Writing</span></div>
       </div>
     </div>
-
     <div class="exp-item reveal">
       <div class="exp-meta">
         <div class="exp-date">Feb 2019 — Oct 2022</div>
@@ -339,7 +349,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   </div>
 </section>
 
-<!-- SKILLS -->
 <section class="section section-alt" id="skills">
   <div style="max-width:1100px;margin:0 auto;">
     <div class="reveal" style="text-align:center;margin-bottom:3rem;">
@@ -385,7 +394,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   </div>
 </section>
 
-<!-- EDUCATION -->
 <section class="section" id="education">
   <div style="max-width:960px;margin:0 auto;">
     <div class="reveal" style="text-align:center;margin-bottom:3rem;">
@@ -410,7 +418,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="section section-alt" id="contact">
   <div class="contact-inner reveal">
     <p class="s-tag">— Let's Connect</p>
@@ -433,12 +440,16 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
         <div class="cc-lbl">Status</div>
         <div class="cc-val" style="color:var(--green)">Available for Work</div>
       </div>
+      <a href="https://www.linkedin.com/in/armani-smith-gibbs-4645a53b7" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <div class="cc-icon">🔗</div>
+        <div class="cc-lbl">LinkedIn</div>
+        <div class="cc-val">armani-smith-gibbs</div>
+      </a>
     </div>
     <a href="mailto:atsg789@hotmail.com" class="btn btn-gold">Send a Message</a>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="ft-name">Armani Smith-Gibbs</div>
   <div class="ft-copy">© 2026 · Physics Researcher &amp; AI Specialist</div>
@@ -447,14 +458,11 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 5rem
 <div id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</div>
 
 <script>
-/* CURSOR */
 const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
 document.addEventListener('mousemove',e=>{
   cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';
   setTimeout(()=>{ring.style.left=e.clientX+'px';ring.style.top=e.clientY+'px';},55);
 });
-
-/* STARS */
 const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
 let W,H,stars=[];
 function resize(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight;}
@@ -462,14 +470,10 @@ function initStars(){stars=[];for(let i=0;i<180;i++)stars.push({x:Math.random()*
 function draw(){ctx.clearRect(0,0,W,H);stars.forEach(s=>{s.a+=s.sp;if(s.a>1)s.a=0;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(212,168,75,${s.a*.5})`;ctx.fill();});requestAnimationFrame(draw);}
 window.addEventListener('resize',()=>{resize();initStars();});
 resize();initStars();draw();
-
-/* REVEAL */
 const obs=new IntersectionObserver(entries=>{
   entries.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*70);});
 },{threshold:.08});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-
-/* NAV */
 const navbar=document.getElementById('navbar');
 const secs=[...document.querySelectorAll('section[id]')];
 const links=[...document.querySelectorAll('.nav-links a')];
@@ -480,8 +484,6 @@ window.addEventListener('scroll',()=>{
   secs.forEach(s=>{if(window.scrollY>=s.offsetTop-220)cur2=s.id;});
   links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur2));
 });
-
-/* HAMBURGER */
 const ham=document.getElementById('hamburger'),mob=document.getElementById('mobileMenu');
 ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open');});
 function closeMenu(){ham.classList.remove('open');mob.classList.remove('open');}
